@@ -1,8 +1,8 @@
-# AZ-104: Azure Administrator Associate – Virtual Machine Lab Practicals (Labs 097–107)
+# AZ-104: Virtual Machine Lab Practicals (Labs 097–107)
 
 ## Overview
 
-This repository documents my hands-on practical experience while preparing for the **Microsoft Azure Administrator Associate (AZ-104)** certification.
+This repository documents my hands-on practical experience for the **Microsoft Azure Administrator Associate (AZ-104)** certification.
 
 The labs focus on Azure Compute, particularly the deployment, configuration, management, security, availability and migration of Azure Virtual Machines.
 
