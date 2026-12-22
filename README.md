@@ -75,6 +75,7 @@ Recommended security practices include:
 - Connecting virtual machines to existing virtual networks.
 - Understanding the importance of securing RDP access.
 
+![Windows VM](create-virtual-machine.png)
 ---
 
 ## Lab 098 – Creating a Linux Virtual Machine with SSH Keys
@@ -116,6 +117,8 @@ The private key must remain confidential because anyone with access to it may be
 - Configuring SSH authentication during Linux VM deployment.
 - Understanding secure remote administration of Linux virtual machines.
 - Applying secure access management principles.
+
+![Linux VM](create-linux-vm098.png)
 
 ---
 
@@ -246,6 +249,8 @@ Important considerations include:
 - Expanding managed disk capacity.
 - Understanding the difference between Azure disk resizing and guest OS filesystem expansion.
 
+![Adding and expanding disk size](Expand_disk_size.png)
+
 ---
 
 ## Lab 101 – Creating an OS Disk Snapshot and Understanding Disk Swap
@@ -312,6 +317,9 @@ A proper recovery strategy should include:
 - Differentiating snapshots from Azure VM images.
 - Recognising the importance of backup and recovery planning.
 
+![OS Disk Snapshot](OS_disk_snapshot.png)
+![OS Disk Snapshot](OS_disk_snapshot2.png)
+
 ---
 
 ## Lab 102 – Encryption at Host
@@ -351,6 +359,8 @@ This ensures that data is encrypted before it leaves the physical host and is pe
 - Differentiating host-level encryption from managed disk encryption.
 - Understanding encryption at the physical compute host.
 - Recognising the importance of layered encryption in Azure security.
+
+![Encryption at host](encryption_at_host.png)
 
 ---
 
@@ -476,6 +486,9 @@ Important considerations include:
 - Associating managed disks with customer-managed encryption keys.
 - Verifying disk encryption configurations.
 
+![Disk Encryption Set](disk_encryption_set.png)
+![Customer Managed Keys](CMK.png)
+
 ---
 
 ## Lab 104 – Availability Sets: Configuring Two VMs Across Fault and Update Domains
@@ -539,6 +552,8 @@ For production workloads, additional considerations include:
 - Understanding how Azure distributes virtual machines.
 - Improving application availability.
 - Recognising the importance of redundancy in cloud infrastructure.
+
+![Availability Sets](av_set.png)
 
 ---
 
@@ -760,6 +775,8 @@ These may include:
 
 The destination environment must have suitable networking and security configurations.
 
+![Azure Resource Mover](resource_mover.png)
+
 ### Azure Resource Mover vs. Azure Site Recovery
 
 Although both services involve moving or replicating Azure workloads, their primary purposes differ.
@@ -829,13 +846,3 @@ The exercises reinforced the importance of implementing secure access controls, 
 As I continue preparing for the Microsoft Azure Administrator Associate certification, these practical exercises form part of my growing hands-on Azure administration portfolio.
 
 ---
-
-**Certification Path:** Microsoft Certified: Azure Administrator Associate (AZ-104)
-
-**Domain:** Azure Compute
-
-**Lab Coverage:** 097–107
-
-**Platform:** Microsoft Azure
-
-**Documentation:** Hands-on practical implementation and learning notes.
