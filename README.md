@@ -181,6 +181,8 @@ Resizing should therefore be based on workload requirements, resource utilisatio
 - Recognising the relationship between VM performance and cost.
 - Planning VM resizing while considering potential downtime.
 
+![Resize VM](resize_vm.png)
+
 ---
 
 ## Lab 100 – Adding and Expanding a Data Disk
@@ -488,6 +490,7 @@ Important considerations include:
 
 ![Disk Encryption Set](disk_encryption_set.png)
 ![Customer Managed Keys](CMK.png)
+![Disk CMK](disk-cmk02.png)
 
 ---
 
@@ -618,6 +621,9 @@ Additional components may include:
 - Differentiating Availability Sets from Availability Zones.
 - Designing more resilient cloud applications.
 
+![AV Zone1](vm-z1.png)
+![AV Zone2](vm-z2.png)
+
 ---
 
 ## Lab 106 – Moving a Virtual Machine to Another Resource Group
@@ -684,6 +690,8 @@ To relocate supported Azure resources between regions, Azure Resource Mover is t
 - Identifying resource dependencies.
 - Understanding the difference between resource group moves and regional migrations.
 - Recognising Azure Resource Mover as a regional migration service.
+
+![Moving VM to another rg](moving_resources_in_rg.png)
 
 ---
 
